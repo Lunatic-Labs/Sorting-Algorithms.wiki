@@ -8,7 +8,7 @@ There are a variety of sorting algorithms used in computer science. The Sorting-
 
 This project generates a randomized array of integers which each sorting algorithm will sort from lowest to highest. A copy of the randomized array will be made and sorted with a built-in sorting algorithm. This copy array will then be used to check the accuracy of each array that the implemented sorting algorithms have sorted. Each algorithm is timed as it sorts the array. The results are recorded in a CSV file.
 
-# Results Output
+# Results 
 
 See README.md file for instruction on running the Sorting-Algorithms project
 
