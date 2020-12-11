@@ -1,6 +1,6 @@
 Welcome to the Sorting-Algorithms wiki!
 
-# The Problem this project solves
+#The Problem this project solves
 
 There are a variety of sorting algorithms used in computer science. The Sorting-Algorithm project analyzes the computational time of the most popular sorting algorithms. The goal of this project is to determine which sorting algorithm can sort a randomized array the quickest.
 
